@@ -1,0 +1,13 @@
+%{
+%}
+%%
+
+[0-9]+ {printf("digit valid\n");}
+.+ {printf("digit invalid\n");}
+%%
+int yywrap(void){}
+int main()
+{
+    printf("enter digit:");
+    yylex();
+}
